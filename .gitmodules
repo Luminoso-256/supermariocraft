@@ -1,0 +1,6 @@
+[submodule "handheld/project/lib_projects/SDL"]
+	path = handheld/project/lib_projects/SDL
+	url = https://github.com/libsdl-org/SDL
+[submodule "handheld/project/lib_projects/libpng"]
+	path = handheld/project/lib_projects/libpng
+	url = https://github.com/glennrp/libpng
